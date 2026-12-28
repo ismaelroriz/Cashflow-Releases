@@ -1,7 +1,7 @@
 {
-  "versionCode": 83,
-  "versionName": "2.8.0",
+  "versionCode": 84,
+  "versionName": "2.8.1",
   "packageName": "com.caixinhas.app",
-  "apkUrl": "https://github.com/ismaelroriz/Cashflow-Releases/releases/download/v2.8.0/cashflow.apk",
-  "sha256": "00fab83475ca178806dbff849a4a7e286155f5f785086e19ba4cbec383b5d9f6"
+  "apkUrl": "https://github.com/ismaelroriz/Cashflow-Releases/releases/download/v2.8.1/cashflow.apk",
+  "sha256": "ea11466ecab3b9f0e32e1af65852b68a62180fe48e0698b54a68ecda55cb1d46"
 }
